@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:10:56.839Z",
+  "updated": "2026-12-03T13:37:18.281Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -79,7 +79,7 @@
     },
     {
       "date": "2026-12-01",
-      "price": 387.92
+      "price": 376.88
     }
   ],
   "auctions": [
@@ -134,60 +134,6 @@
           "label": "Bulls 600-700 lb",
           "low": "280",
           "high": "318"
-        }
-      ]
-    },
-    {
-      "code": "RH_LS151",
-      "name": "Staunton VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-11-25",
-      "head": 778,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "430",
-          "high": "455"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "385",
-          "high": "435"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "340",
-          "high": "367"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "350",
-          "high": "355"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "310",
-          "high": "350"
-        },
-        {
-          "label": "Heifers 600-700 lb",
-          "low": "275",
-          "high": "295"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "411",
-          "high": "420"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "300",
-          "high": "350"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "310",
-          "high": "310"
         }
       ]
     },
@@ -248,22 +194,10 @@
   ],
   "news": [
     {
-      "title": "Cattle and Hog Futures Rally as Fund Buying Lifts CME Livestock Markets - AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRloySjRWcHBZdG5UZENqUm5fVTl4WDlxRFJpQ3IyOEg3Q2o0Q2JPZmpYYkI5Q0Zmc1lIM2NPRlVjM291ZEpPM2F1RG8tdEUxQmVTRWpIZjlFUzFMVFotbTdyOTJJaHVsbm5XdXlpdXFaV2VDamVQallBRWRPM3VURzc1MkstQk5nYzFjMEU1Z1k1dTRhR2tSQ0tiZzdFRXZtUDFNTzdsV2hrRWp4WWE3c2l3?oc=5",
-      "source": "AgroLatam",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Feedlot Losses Mount: What Red Ink in the Yards Means for Cow-Calf Producers - Drovers Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0J2S3ZwSkhrdWVDX0hfUmw1cHVoS1V4b1laQWplNGZob1JGdFR0ZC1SRDRvOHk0ZlNhTkd1ZjFMN1lGLTZFc19LbjdidVpOcy1VcWVOUG02VmdESm1qcXVxUTlOX0Ffb1I0S1NFUG9FdFhZdGRhNW9xYWNnVFgtZ3hoNWZabE1CYWF6ZmxteVFhcXNBS1FWXw?oc=5",
-      "source": "Drovers Magazine",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "USDA Cattle Report Dec 1, 2026: Formula Purchases, Steer and Heifer Prices - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWs5UzBHcU8wMXloUXRCYmVWLUZxZXNxeUhwTW1ORGNQbmpYaExENTlrdXNzSnA0S1E4TVJrc2hocGlhY01HNFllMGUyZGNoU0hybTVVdXJ2S1M4SS01SzhEWnhfM2NxWnBPanpBTF8yUTMydWVhUHdQMjU1LXZaLURadUw4QUZacUlCOUJucktYTXd4bXJkSWJEZnljQzNuUGxTRlJn?oc=5",
+      "title": "USDA Boxed Beef Cutout Values: Choice and Select Prices, Load Counts, and Primal Values - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOVdTU1ZRUXYzMlZ0WDF4SnpCUUo4UWNVYlhYNXZVV2ZIc3V1YWZxMTdmQUhxWmpTc1VoQW1vcXBSa2NPZ2VwQ2tZLUMteDVFX2VocmgtMjJOUXVhM1NJbjVnOFgtOFhHNDlGU2hOeW1qWkNSQlhXelZ3bWVkYXdFVjBndWNWaGtDNElEa2JnUQ?oc=5",
       "source": "IndexBox",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "title": "Cattle Prices Face a 2027 Test as Beef Imports Rise and Herd Supplies Tighten - AgroLatam",
@@ -272,34 +206,28 @@
       "date": "2026-11-30"
     },
     {
-      "title": "South Branch Valley Livestock Exchange November 28, 2026 Auction Results - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFhqTFViNnFXOVhyV1lPQ3BRYVZfWjV6SDg5VGJQTWl6TVlwZHg5OEF5dUhOcG9URThlQ0RUOEdVaWJaQ0Z1a1BPUFpTR3FPM2dtZ1V1eklRTmx5ZS1lVHcwdFZmdXJSY2hjdGpjenZTdlhWR3FNaGhHbFh1Mml2WGFRYmtqY0czcFFaZzdSVWVQV28yRjBnbmQwUkNGRE0?oc=5",
-      "source": "IndexBox",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "What’s Up With Cattle Prices? - Successful Farming",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GakVmT0tHdkhabU8xRDNnMDRGdWd6d0c5S0FEVVFPOFc2MnBUMUxJYjFOOXpPemJiMGFUMkNTT0RvelpyOUJvOU1RVGJFX2R5TFdNaE9xRDhTNURpUDI3WHRlOV90V2xpeXJLMDNkdGJsV00?oc=5",
-      "source": "Successful Farming",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "USDA announces more tools, options for beef industry - Michigan Farm News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMFR5VkVxODNsT1dKYlEwUUg3dVVZVndDLXV3Wk9kUTVSem9Zd0c3VjlkaUZaMUZnV2U4bHd3UFczSzZxdkZjeHdzczVJdjFxR3NCME9sX0s2SFRaWi01TFA2blh2c0lqa0pxME9McUppU2dteGhtc29SbEVmZ3pYaGFnbjdtZ2RvZ18ySHR0Rk00NTZIMGFySGNSQ09nZw?oc=5",
-      "source": "Michigan Farm News",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "November 2026 USDA Cattle on Feed summary - Beef Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVpQeHhmbUtYTVRJMzhqVW5qU2tqR0E3dklCSTNkTjc5Ym5lZXhqb0tPdmY4SHc3VmJhbFB2WW1fS0Q3VEtLN3NKNFpCQ0JCNklMbEJyTkN5OXJNZFBNOXJTbnNyOFdaYTJ1bWdDZXhZYmswMDYzR29nVENwZ1ZHRnEwQk91TmFFMHc?oc=5",
-      "source": "Beef Magazine",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "USDA direct cattle prices - High Plains Journal",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Pd2ZTNjJKLUtUSFpTRXlrbFE3VHdwNEdNM21rUld1RUZXZnF3RjVnWWFKRFo3VG5YdUNlbjdRVGpYVUdTQnZiMG5ESzRwTGFtSjZWVjYwSjRIUXEtVnVqTjNmWnNSUQ?oc=5",
-      "source": "High Plains Journal",
+      "title": "Record-Low Cattle Placements Again? USDA Report Could Shake Beef Markets - AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMUdmVFRCMjkxd3FHSGlfTk5qY3NfX00wS21GSVFscmZ4TGNVT2YxSnBuUHJNTHJhREpyWWZuODZyRXZ2dVN4UHlSNGZmbUppcW5GM3pTV3ZyUTlHd3AwbEJWY3RlYjRyQ2E5NVJjVk5nQkZVUEdzWjBXWGlnVXVCZk9iN3dpdVliOXdLeWtZSQ?oc=5",
+      "source": "AgroLatam",
       "date": "2026-11-19"
+    },
+    {
+      "title": "Give gift of recognition: Nominate a Mid-Atlantic Master Farmer - Farm Progress",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQng3TGFCeTVRQVVaeGoybzJuRWJBVWFVWXh2UW9uYjhIS1JXNjBPMTZLdEdLNHhKc2FoVWozOXAxYnJ3dW0zSFlsSGM5RHU3VWw1cnRZRVgtTHR0V1d2NFE5dC1PbE5vWkRhZ3pXMXJ6RHJuUTVjVE94QnZOSjFOUUdyZmtldXd0cjA5a2FKMk5kaTNZMEN0dXd1T2ZPYnc?oc=5",
+      "source": "Farm Progress",
+      "date": "2026-11-13"
+    },
+    {
+      "title": "Op-Ed: Cattle Market Turmoil Threatens America’s Independent Producers - Morning Ag Clips",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYldmR2pZb0luLXFCRXp6Q3ZhNkgwZTVTbl9ieDYza25OMEx1Sk1ITFpZeWc0aHNOM3ZwT2dTRlVFN0ZRY1dSWGw5T05hRUNkU092TS1odTNyT1lkX3hLZU4tbXpIR2VFdVdvNDg2dHdIUzhWU0xaRkJrbHJpR3NBZVBGQ2I3X1psdEhmOTNSeTQ4X1RPcDJ1NkhpRlh3NFpWRXc?oc=5",
+      "source": "Morning Ag Clips",
+      "date": "2026-11-07"
+    },
+    {
+      "title": "USDA cattle market report - High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jN3JXY3R4SE1YZlVwSkNnaC03MkptNUx6MVloZ1Q0NTNlVDBtUkxnMnpiSF9QeklfRlpVaXhZd0VVdFdWem51ZUp4aTZmWXU2bEozN3RONDIwYWtNVGNYLXlLUQ?oc=5",
+      "source": "High Plains Journal",
+      "date": "2026-11-05"
     },
     {
       "title": "Following President Trump's Executive Orders, USDA Updates its Cash Cattle Market Reports to Advance Transparency - USDA (.gov)",
@@ -308,16 +236,34 @@
       "date": "2026-10-20"
     },
     {
-      "title": "Unpriced Contracts: How Packers Weaken the Cash Cattle Market - Morning Ag Clips",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWxBTGpHTk1CTHgzMEFRNHR4ZkR3SXZHMnIzeW9tTGlvdzZxczVjQnFBN2xIbEl3YUlCek8zWDhSU29HTUphVk9nZXViUXFERVVncnlOeFZfS0tHdmhHbE1neWMtNFEwal90NjBoTks4aUtNZWhtMkRqU2hjdW5YSmRKby1QR01PMFJtVWo5SV82Si1sb05z?oc=5",
-      "source": "Morning Ag Clips",
-      "date": "2026-10-14"
+      "title": "Cattle Market Standoff: Shrinking Supply Meets Stalled Wholesale Beef Prices - Drovers Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDIyblJGTC1pMVI1aktudC00VXA3eW5SOS1rRUdtZ2lyamJiNl82eVNBOHBMR0stUjdnaG5Tb0tyNWJab2pMNFlOS2ZhUDM0ZGpNVi15cmVWQ09EeXQtVnVxTjc2ak55TV83V1VmX3dKX1ZQeTBBSTRERDF4VEl5Q1hXWVNpV1Y3NVhCMS1SVVhRQi1wc1dVTklaSklUanNhUU5hNDJhUQ?oc=5",
+      "source": "Drovers Magazine",
+      "date": "2026-10-13"
     },
     {
-      "title": "First Thing Today | Grain markets feeling heavy at mid-week - Pro Farmer",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXNHdGxrWXBkN24wLVNuRFQwU003bkhubVlsT0ZEOThkTkFRdmJyOGNSTjdTLVppMDVwZENCTFJKUHV3Zl9uU3hxNXpTd01oYkJYUDUzY2dpWTA0SGU5dTkxSnNpaUlXa2xDRGJWcGZzRFhtM05zOGdSOVJ1RzRYXzRNeFc5WTlDZkRGcWFBaEk0bm8zTWRyRjRGU2FPYllFdllMNjZB?oc=5",
+      "title": "First Thing Today | Soybeans lead grains lower on Trump-Xi summit disappointment - Pro Farmer",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXo1UUR3UmstalBNRlBjbU9vYXRvQ3ptZUg1NFhBNjZIQ0JiTEotLTBTUW9xdnFsSGROQlA0bUNmQ1Zlbk1aMW1jRzZ0SE5BVTc4Y3ppSUwwdDAtMG5RRGd1QUJPWURIYUpESnJldkstenhZaUNWUUFIMFdmME10eVFXXzV6dWExTW1DU3BObV8xeE5TZDVfTDRvTlczRUNiQjBCWU1kaXNwb19JSzc3RDlOclduSUVPUmdIWVVVTDhQQQ?oc=5",
       "source": "Pro Farmer",
-      "date": "2026-09-23"
+      "date": "2026-09-28"
+    },
+    {
+      "title": "First Thing Today | Grains mixed overnight; bulls need a spark - Pro Farmer",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzNOelZNTkFjRUNKWl9GazdlTXI4YjNmZUlnLXU1dnZRZC10QTJLRkk0UlhfTEpkWmU0RF83a3YxaEJMU2p4OGVvQ3k3N1Rtc1lpRmFrMzliMndzaGVtUEk2cVJ1dElwTHFScVZyMFc5aVhrMFhPTElFWGpsOXloSl9Vb3lPbE90clZNLVF5MEZDZS12bWYyY0E4bFZHeGZxTnBfaDFEMzU3UQ?oc=5",
+      "source": "Pro Farmer",
+      "date": "2026-09-18"
+    },
+    {
+      "title": "Virginia cattle farmers react to new beef import policy - WDBJ7",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVlGVC1ndmVucmlORWJFd3NUU1NaNjE5bE1YbUgzbS1QS0RKZEY4OE9xNUt4eFp1Zm83RWhEMXJ3RjNqNVZ1eWNuNlNuNkNxRExpTzRwaV9NRmFBcWxDUzhhVm54c1ZXTUQ2QXJVZVdiUHVVZ1U2dTYyZExpYUdPa3Q4X3BaUzBUckRfUTFfONIBowFBVV95cUxQMlU4SEFhTW9nVGZKTXUyVHptcGJpajVwWTI0QlFWZHhXZktmVmFQeUFoMmdVVktPV1RxeTVLbXhIc2R2Tzg2NW5ySXgxQkJYMlN4VTVTNENyeU03d2h3c2N0cktqQ19lc2xORExvRThpazJFT21FMjhzYVIxUnRRNzZqRXB3Z0FZeDlZWTVoSlkzTnNtV3Z5bkNzQ1B0ZmViS25B?oc=5",
+      "source": "WDBJ7",
+      "date": "2026-09-01"
+    },
+    {
+      "title": "Governor Spanberger Stands Alongside Cattlemen Facing Rising Input Costs, Consequences of Trump Administration Plan to Undercut Virginia Beef - Governor of Virginia (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmdDUmtMTnFzdnpkS1J4Z1kxdUFPd01OMTN2NnM4NjFDa2lmcFZ1NmNVUzY0TzVncWIzUGxHREF5blB4ZV9FMUVqcGtBNXlzTHdwc3VsOTdJUEhtZ3ExRFQ4N01mMHRFZVYtdXZIcWdKazJiZzRacFpVbTZBV3JtUmZmS3ZaU0Q5bjdBV3NqVzBnblN2N2RSb2sxSGt2YmM?oc=5",
+      "source": "Governor of Virginia (.gov)",
+      "date": "2026-09-01"
     }
   ]
 }
