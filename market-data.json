@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:38:07.492Z",
+  "updated": "2026-12-08T22:29:34.785Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -84,9 +84,67 @@
     {
       "date": "2026-12-07",
       "price": 395.5
+    },
+    {
+      "date": "2026-12-08",
+      "price": 395.08
     }
   ],
   "auctions": [
+    {
+      "code": "RH_LS149",
+      "name": "Wytheville VA Livestock Auction",
+      "location": "Richmond, VA",
+      "report_date": "2026-12-08",
+      "head": 322,
+      "categories": [
+        {
+          "label": "Steers 400-500 lb",
+          "low": "375",
+          "high": "415"
+        },
+        {
+          "label": "Steers 500-600 lb",
+          "low": "350",
+          "high": "408"
+        },
+        {
+          "label": "Steers 600-700 lb",
+          "low": "315",
+          "high": "345"
+        },
+        {
+          "label": "Heifers 400-500 lb",
+          "low": "325",
+          "high": "345"
+        },
+        {
+          "label": "Heifers 500-600 lb",
+          "low": "325",
+          "high": "330"
+        },
+        {
+          "label": "Heifers 600-700 lb",
+          "low": "285",
+          "high": "300"
+        },
+        {
+          "label": "Bulls 400-500 lb",
+          "low": "385",
+          "high": "385"
+        },
+        {
+          "label": "Bulls 500-600 lb",
+          "low": "300",
+          "high": "300"
+        },
+        {
+          "label": "Bulls 600-700 lb",
+          "low": "283",
+          "high": "328"
+        }
+      ]
+    },
     {
       "code": "RH_LS151",
       "name": "RESENDING WITH CORRECTION TO BREAKER HIGH YIELDING PRICE",
@@ -194,60 +252,6 @@
           "high": "330"
         }
       ]
-    },
-    {
-      "code": "RH_LS149",
-      "name": "Wytheville VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-12-01",
-      "head": 401,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "402",
-          "high": "448"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "360",
-          "high": "400"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "300",
-          "high": "353"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "322",
-          "high": "370"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "315",
-          "high": "342"
-        },
-        {
-          "label": "Heifers 600-700 lb",
-          "low": "310",
-          "high": "370"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "375",
-          "high": "420"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "325",
-          "high": "378"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "280",
-          "high": "318"
-        }
-      ]
     }
   ],
   "news": [
@@ -258,10 +262,16 @@
       "date": "2026-12-07"
     },
     {
-      "title": "USDA Weekly Beef Reports: Boxed Beef Cutout, Slaughter and By-Product Data - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQl9pZzNvbUxyYXMwTUtGSTZFdTRnVkJIQ3pqMlpqczkyNVRRQURzRDhMRlBoa0pQYndyaHNVNXZxcEsyUGFrbVFEUXNaUVgtSnlsZENaSWFlRTVzSlBOSU5LdFdSTjRNQjBJQ2Z3aXVZLUtGNi1LREV2Um52RW5sb1dxdWFUTzFfWDZ5eGtIVms3cmljMVE?oc=5",
+      "title": "USDA Feeder Cattle Report: Futures Settle Lower as Auction Prices Hold - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnNmUFdudUdiS2lfWDhVQUUyNFBRUFZEaFN1SE02Um5BQm5UbTQ5QThlVkxlN1FxcGpDb2hpczZwQXFDNnQtS1MwY09Dc2tpanBaOFpiNlNxTWtZRmw0TThFcG0tODB3YVVRdDB1OGhhT1RhOUtyQTI3dlU3T0VUbHFlRjNYRC1FaVlUM2hQT3Z0alA1ZUpVSDlCSm0teDJx?oc=5",
       "source": "IndexBox",
       "date": "2026-12-07"
+    },
+    {
+      "title": "What’s Up With Cattle Prices? - Successful Farming",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GakVmT0tHdkhabU8xRDNnMDRGdWd6d0c5S0FEVVFPOFc2MnBUMUxJYjFOOXpPemJiMGFUMkNTT0RvelpyOUJvOU1RVGJFX2R5TFdNaE9xRDhTNURpUDI3WHRlOV90V2xpeXJLMDNkdGJsV00?oc=5",
+      "source": "Successful Farming",
+      "date": "2026-11-23"
     },
     {
       "title": "USDA announces more tools, options for beef industry - Michigan Farm News",
@@ -292,12 +302,6 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYldmR2pZb0luLXFCRXp6Q3ZhNkgwZTVTbl9ieDYza25OMEx1Sk1ITFpZeWc0aHNOM3ZwT2dTRlVFN0ZRY1dSWGw5T05hRUNkU092TS1odTNyT1lkX3hLZU4tbXpIR2VFdVdvNDg2dHdIUzhWU0xaRkJrbHJpR3NBZVBGQ2I3X1psdEhmOTNSeTQ4X1RPcDJ1NkhpRlh3NFpWRXc?oc=5",
       "source": "Morning Ag Clips",
       "date": "2026-11-07"
-    },
-    {
-      "title": "October 2026 USDA Cattle on Feed highlights - Beef Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMy05T1hJal9oaHVla1p0TFE0OXNaRjNGSkdWMTN3UURRc1ZhZXNQUFk3QUxpaXAwd1ozbTNOcVVSUXBnSDBLQnZMTFRQeDltc09NYlRhQjRNaXlycjA5WFROaFZIaW1PWUI2b3AxRl9FdXFWcERsaXJ6Q3FtWFFNWDRYMVliX2hQQ1FwTA?oc=5",
-      "source": "Beef Magazine",
-      "date": "2026-10-23"
     },
     {
       "title": "Following President Trump's Executive Orders, USDA Updates its Cash Cattle Market Reports to Advance Transparency - USDA (.gov)",
