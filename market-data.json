@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:24:40.992Z",
+  "updated": "2026-12-08T00:38:07.492Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -80,9 +80,121 @@
     {
       "date": "2026-12-01",
       "price": 376.88
+    },
+    {
+      "date": "2026-12-07",
+      "price": 395.5
     }
   ],
   "auctions": [
+    {
+      "code": "RH_LS151",
+      "name": "RESENDING WITH CORRECTION TO BREAKER HIGH YIELDING PRICE",
+      "location": "Richmond, VA",
+      "report_date": "2026-12-07",
+      "head": 1097,
+      "categories": [
+        {
+          "label": "Steers 400-500 lb",
+          "low": "431",
+          "high": "455"
+        },
+        {
+          "label": "Steers 500-600 lb",
+          "low": "385",
+          "high": "423"
+        },
+        {
+          "label": "Steers 600-700 lb",
+          "low": "335",
+          "high": "359"
+        },
+        {
+          "label": "Heifers 400-500 lb",
+          "low": "358",
+          "high": "363"
+        },
+        {
+          "label": "Heifers 500-600 lb",
+          "low": "325",
+          "high": "348"
+        },
+        {
+          "label": "Heifers 600-700 lb",
+          "low": "285",
+          "high": "315"
+        },
+        {
+          "label": "Bulls 400-500 lb",
+          "low": "391",
+          "high": "408"
+        },
+        {
+          "label": "Bulls 500-600 lb",
+          "low": "345",
+          "high": "350"
+        },
+        {
+          "label": "Bulls 600-700 lb",
+          "low": "303",
+          "high": "303"
+        }
+      ]
+    },
+    {
+      "code": "RH_LS152",
+      "name": "Tri-State VA Livestock Auction",
+      "location": "Richmond, VA",
+      "report_date": "2026-12-07",
+      "head": 1027,
+      "categories": [
+        {
+          "label": "Steers 400-500 lb",
+          "low": "405",
+          "high": "450"
+        },
+        {
+          "label": "Steers 500-600 lb",
+          "low": "385",
+          "high": "420"
+        },
+        {
+          "label": "Steers 600-700 lb",
+          "low": "330",
+          "high": "357"
+        },
+        {
+          "label": "Heifers 400-500 lb",
+          "low": "340",
+          "high": "405"
+        },
+        {
+          "label": "Heifers 500-600 lb",
+          "low": "310",
+          "high": "385"
+        },
+        {
+          "label": "Heifers 600-700 lb",
+          "low": "285",
+          "high": "325"
+        },
+        {
+          "label": "Bulls 400-500 lb",
+          "low": "385",
+          "high": "445"
+        },
+        {
+          "label": "Bulls 500-600 lb",
+          "low": "345",
+          "high": "410"
+        },
+        {
+          "label": "Bulls 600-700 lb",
+          "low": "285",
+          "high": "330"
+        }
+      ]
+    },
     {
       "code": "RH_LS149",
       "name": "Wytheville VA Livestock Auction",
@@ -136,68 +248,20 @@
           "high": "318"
         }
       ]
-    },
-    {
-      "code": "RH_LS152",
-      "name": "Tri-State VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-11-23",
-      "head": 1435,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "365",
-          "high": "430"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "350",
-          "high": "398"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "342",
-          "high": "385"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "340",
-          "high": "370"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "310",
-          "high": "340"
-        },
-        {
-          "label": "Heifers 600-700 lb",
-          "low": "277",
-          "high": "315"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "350",
-          "high": "410"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "335",
-          "high": "365"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "270",
-          "high": "300"
-        }
-      ]
     }
   ],
   "news": [
     {
-      "title": "USDA Boxed Beef Cutout Values for December 4, 2026 - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVlQeTlBLUxIXzV0Vm5xckxOWFljTkFKMEx6a1poRFdQaF9yU3lweW5acFI3UlVjTDV2aWRSNllVS0p1RkREMWpycTUxUlNRcGJ0SzI0YUxIZDM5X1ROUTRhVGxoalppbm96RXlrTWlUMWREMEdaczFGZlY4cXpJbXM5VU4xVm01N2pxWFFIMUFLSzllbjRDbFJyMEhCdw?oc=5",
+      "title": "Feeder cattle market: Strong prices to continue into 2027 - Beef Central",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOE9zdG5wcTdrM3pCUjJSUDBBUWhqdWZXS2xYbE9ZclJzd2VreHFBV1libWVZUmdLaVJkQ28zamRic29mTUkxdzlQWS1iaDRmSVd5RFB0TVRkRjAxaURFR3QyVlRnMTRHZ1FDeUY3RXdGaEt6WkNWZlpjcFFXVGFNN1Z5cXJhVWNDTnh4RlJUdjZzSjl5NUY0eTJ5TWY?oc=5",
+      "source": "Beef Central",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "USDA Weekly Beef Reports: Boxed Beef Cutout, Slaughter and By-Product Data - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQl9pZzNvbUxyYXMwTUtGSTZFdTRnVkJIQ3pqMlpqczkyNVRRQURzRDhMRlBoa0pQYndyaHNVNXZxcEsyUGFrbVFEUXNaUVgtSnlsZENaSWFlRTVzSlBOSU5LdFdSTjRNQjBJQ2Z3aXVZLUtGNi1LREV2Um52RW5sb1dxdWFUTzFfWDZ5eGtIVms3cmljMVE?oc=5",
       "source": "IndexBox",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "title": "USDA announces more tools, options for beef industry - Michigan Farm News",
@@ -258,12 +322,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzNOelZNTkFjRUNKWl9GazdlTXI4YjNmZUlnLXU1dnZRZC10QTJLRkk0UlhfTEpkWmU0RF83a3YxaEJMU2p4OGVvQ3k3N1Rtc1lpRmFrMzliMndzaGVtUEk2cVJ1dElwTHFScVZyMFc5aVhrMFhPTElFWGpsOXloSl9Vb3lPbE90clZNLVF5MEZDZS12bWYyY0E4bFZHeGZxTnBfaDFEMzU3UQ?oc=5",
       "source": "Pro Farmer",
       "date": "2026-09-18"
-    },
-    {
-      "title": "Virginia Market News Service weekly ag brief — Sept. 4, 2026 - The Tidewater News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTB5X1hueXVLaDFWNUF6QVV4R0k5Qm9DYnMwX0kzaVZjVlJSNVU4cnczZ1dscUdiNmRWQWFfNUFFcFJQb3BwSUZWdjNfeEJweC1vRFgyb25adXc3WktKeVVTRnBaV2RsZkxkSmdvYkJFTUFDaHNweXhfSklDM043SHZUak4yZnlOQ3N5WjNWdHNNbERySFljSVJReW5FYzAtNTZwamtkRTdJWi1EYWlFeQ?oc=5",
-      "source": "The Tidewater News",
-      "date": "2026-09-08"
     }
   ]
 }
