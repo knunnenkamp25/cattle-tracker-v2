@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-11T04:32:18.931Z",
+  "window_days": 7,
+  "collars": {
+    "2-cell": {
+      "device_id": "dev:868531060199697",
+      "fixes": 569,
+      "last_seen": "2026-12-11T03:52:11+00:00",
+      "last_location": {
+        "lat": 37.7859225,
+        "lng": -77.22413671875
+      },
+      "battery_now": 4.3046875,
+      "battery_window_start": 4.3242188,
+      "battery_min": 4.28125,
+      "battery_max": 4.3242188,
+      "drain_v_per_day": 0.002450776650947811,
+      "projected_days_to_cutoff": 409.9465773886202,
+      "cutoff_v": 3.3,
+      "distance_m_window": 117,
+      "distance_m_24h": 13,
+      "moving_recently": false
+    },
+    "3-cell": {
+      "device_id": "dev:868531063312784",
+      "fixes": 0
+    },
+    "4-cell": {
+      "device_id": "dev:868531063304930",
+      "fixes": 0
+    }
+  }
+}
