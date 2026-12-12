@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:31:39.493Z",
+  "updated": "2026-12-12T04:22:08.986Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -260,10 +260,16 @@
   ],
   "news": [
     {
-      "title": "USDA and DOJ Launch Meatpacking Probe: Market Factor or More Washington Rhetoric? - Drovers Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0tIN0VyTHRRUmlsTjFlQ1lud19RNmhCNkY0cl82eTVlTDc5NUZXZ1dOaWN4YXdWTjN4anB1QWU1TGFiQTZkT2YybzJqM0FNc1FMekpINW1rQkRvWldxZlZhb0d0WU5IV2RPTnJCMGJTM0g0d0ZMcjZFVXlma05qSUozRXlaNWd3RGgxRVl5Yld2QUg5dWF4NzlyN3VYS3VlbjRkN01CVFBqeVlP?oc=5",
-      "source": "Drovers Magazine",
-      "date": "2026-12-10"
+      "title": "Weekly Protein Report: USDA investigation raises questions about competition in cattle markets - The Cattle Site",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDUtS0c2aFZFcWRMaUljcFM1VlluVFRTY2c2cXhxZ0NOTFlZb2FGbFpfWl9zZjZJN09SZEVWcmY0bVJ5WGlLRkFfVy1YVjd0OFB6d1ZsZnFzQTRxdWFNR2xIZl9rdW5VMjM2MEZvd1R3Z3BrNmd2LVNBdXU1MGVEbUJiNFpSR1NwYVdsTlRzcWJzS0R1R0tSYXNPSTRwZHZRMWQ0aTViNDJWTkQxUUFUSWNrZGdiWlBtQ1NDamtqcDg3UkkxdWN2eUhhZko?oc=5",
+      "source": "The Cattle Site",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "USDA Launches Major Review of JBS Foods Over Market Competition; Agriculture Secretary Brooke Rollins Urges States to Ban Lab-Grown Meat - KELO-AM",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jam1uSTl6UWRTd2NlOEQ1MHFZWmVuN1VvMnlma281TlJYUmh1TE9KSlFZOUMtLXlCV0dtTlNyVlNWc0VReGRxdENwZw?oc=5",
+      "source": "KELO-AM",
+      "date": "2026-12-11"
     },
     {
       "title": "USDA Targets JBS and National Beef in Antitrust Investigation - AgroLatam",
@@ -272,9 +278,9 @@
       "date": "2026-12-10"
     },
     {
-      "title": "USDA Launches Sweeping Review of JBS and National Beef Over Meatpacking Competition - Western Ag Network",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVFwTHFJTWFNdUM1dW1aTHJwd1liWmVvWXNPQWlzQ1ZXU0tYMTJtZ3Qyc0FMZ0U5RkItdmkxVlhLMHZfMVUwcTl3U3FQcWlrNWRKNVRxLV8wTVVGV05icWo0VEFuUndfWkdWM1FsOGN0bUdGdHVuSlBMVFkwdUYySWU2cVctRDNoV0wxT0NqMEcwb0JHY3V5WjlVV3ZMVkd0aVZCZERzbGhUZkFFdlZfUGln?oc=5",
-      "source": "Western Ag Network",
+      "title": "USDA and DOJ Launch Meatpacking Probe: Market Factor or More Washington Rhetoric? - Drovers Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0tIN0VyTHRRUmlsTjFlQ1lud19RNmhCNkY0cl82eTVlTDc5NUZXZ1dOaWN4YXdWTjN4anB1QWU1TGFiQTZkT2YybzJqM0FNc1FMekpINW1rQkRvWldxZlZhb0d0WU5IV2RPTnJCMGJTM0g0d0ZMcjZFVXlma05qSUozRXlaNWd3RGgxRVl5Yld2QUg5dWF4NzlyN3VYS3VlbjRkN01CVFBqeVlP?oc=5",
+      "source": "Drovers Magazine",
       "date": "2026-12-10"
     },
     {
@@ -284,21 +290,15 @@
       "date": "2026-12-10"
     },
     {
-      "title": "USDA National Daily Direct Slaughter Cattle Report: Mixed Purchase Volumes - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONlpLSXJyOHpGXzFSZkRZdllOYVZBZXN0dHVzT3d3WlJGcHFWdTBSV3A4Z3VRUGNnajcyVkJnaDZvVUVzS09QS1BzN2EwYzFDb0J5XzRxdms1NjBsUW9SWDZnNUVtTnhITWVDWEtHOXQtd2xGQ2pGVzJLcVBCd2tLbGVJNlFLRGFjUllUNEdtaVNQVkFSYm5yRERXN192Zw?oc=5",
-      "source": "IndexBox",
-      "date": "2026-12-10"
+      "title": "Regional cattle market prices - High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UeEpTWlFaVVhBUV8zYkhyX2xWNUNCaTNiWUlCZTZkVnpqWHp0cGZ6ZjNzU3MtNDBJYkJrZjVWWGVrMFZTdXF6UmtvUmRyU21VaTh2TUtJN0cwT0VHdkljaWZpMDRuaE00dk4w?oc=5",
+      "source": "High Plains Journal",
+      "date": "2026-12-09"
     },
     {
       "title": "JBS, National Beef targeted by USDA in new meatpacker probe - Beef Magazine",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHZRUVNyekFrVjhKVnVfNGZ2OElxTzFpTHJTeGNEQVVOOU1KNmZEWFhMVEhtY1FILUJWSmszTmV6RWtvMTJzaUlteklWLXdOSHRpbkhqaDRLTF83YzRGcjJMTmw1Q3lhVm1laDhfZ05zdVY2Qko5UmhKV3R6M1V2RFdPSTlIZFlRMDVuWHJOMDVsWVdLekFEU0lUZ0ZCdGli?oc=5",
       "source": "Beef Magazine",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Regional cattle market prices - High Plains Journal",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UeEpTWlFaVVhBUV8zYkhyX2xWNUNCaTNiWUlCZTZkVnpqWHp0cGZ6ZjNzU3MtNDBJYkJrZjVWWGVrMFZTdXF6UmtvUmRyU21VaTh2TUtJN0cwT0VHdkljaWZpMDRuaE00dk4w?oc=5",
-      "source": "High Plains Journal",
       "date": "2026-12-09"
     },
     {
