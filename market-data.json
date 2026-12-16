@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:48:14.448Z",
+  "updated": "2026-12-16T05:06:05.456Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -96,14 +96,72 @@
     {
       "date": "2026-12-14",
       "price": 379.92
+    },
+    {
+      "date": "2026-12-15",
+      "price": 377
     }
   ],
   "auctions": [
     {
+      "code": "RH_LS149",
+      "name": "Wytheville VA Livestock Auction",
+      "location": "Richmond, VA",
+      "report_date": "2026-12-15",
+      "head": 277,
+      "categories": [
+        {
+          "label": "Steers 400-500 lb",
+          "low": "325",
+          "high": "400"
+        },
+        {
+          "label": "Steers 500-600 lb",
+          "low": "345",
+          "high": "395"
+        },
+        {
+          "label": "Steers 600-700 lb",
+          "low": "333",
+          "high": "348"
+        },
+        {
+          "label": "Heifers 400-500 lb",
+          "low": "323",
+          "high": "348"
+        },
+        {
+          "label": "Heifers 500-600 lb",
+          "low": "300",
+          "high": "343"
+        },
+        {
+          "label": "Heifers 600-700 lb",
+          "low": "275",
+          "high": "275"
+        },
+        {
+          "label": "Bulls 400-500 lb",
+          "low": "365",
+          "high": "413"
+        },
+        {
+          "label": "Bulls 500-600 lb",
+          "low": "270",
+          "high": "360"
+        },
+        {
+          "label": "Bulls 600-700 lb",
+          "low": "270",
+          "high": "270"
+        }
+      ]
+    },
+    {
       "code": "RH_LS151",
       "name": "Staunton VA Livestock Auction",
       "location": "Richmond, VA",
-      "report_date": "2026-12-14",
+      "report_date": "2026-12-15",
       "head": 547,
       "categories": [
         {
@@ -201,63 +259,15 @@
           "high": "305"
         }
       ]
-    },
-    {
-      "code": "RH_LS149",
-      "name": "Wytheville VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-12-08",
-      "head": 322,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "375",
-          "high": "415"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "350",
-          "high": "408"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "315",
-          "high": "345"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "325",
-          "high": "345"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "325",
-          "high": "330"
-        },
-        {
-          "label": "Heifers 600-700 lb",
-          "low": "285",
-          "high": "300"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "385",
-          "high": "385"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "300",
-          "high": "300"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "283",
-          "high": "328"
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "No Reportable Negotiated Cattle Trades in USDA Five-Area Report - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeGlOcUpESk9WVkZHdFhMUGVfNEJvb2N1YkhBSDY3dlJCWGxXeFVyYktnakltUGljX1dOdnFVcTJHSkM0ZEFjR2lkOU53NGFWRmVUY1h4QV9IU2FHT1RTY1VMZDhWYzRQZEZnWl83VTFTQ0UxWTJjRTFuM1REeWRtRDUyRFc4aVRONE5ZYnlEUEtKeVk?oc=5",
+      "source": "IndexBox",
+      "date": "2026-12-15"
+    },
     {
       "title": "Cattle Prices Extend Losses as Feedlot Margins Shrink Ahead of USDA Report - AgroLatam",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2ZXODFjWWNSbmVRVGt0S2FXamZQZjdSWS1wNFY3VHZDbEZQaWFnM3BJbDhHNWNVbjY5YjhtMkZzaktyQWtGYjVHcE1adUIwVkZ4VjNza3JfRE9ON3NpQjB3b0V2QUhONFpiQ3VVT0FFZk5uWHo1ZTd1SVU3QzNoUWtxTjdlQll0QlN2ZmhvU3hESkpEcHZPVGg1NTBUbGlDVVl4TERJSEMxQXFuNE4zZ0ppd05wUQ?oc=5",
@@ -271,9 +281,9 @@
       "date": "2026-12-14"
     },
     {
-      "title": "USDA Beef Market Reports Show Mixed Cutout and By-Product Pricing - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlZfbkE4a1prOTVCNHdWZEVZVTB3b3ppOThKN1RSSEU2QWY4Qld6enlVcllDUkN6dGducUI1T21WWV8zdERRWDJ6U3JDWW1oVEh4VGZ1aWlCN2JfRFcwd3NoWS1UQmVEWkE1c1dOYXVZZkdQb1BHTXBQdi1EWkU1SXg1SVpxVEM2YnFTeXVaVVdjdms4N09tbjNZUQ?oc=5",
-      "source": "IndexBox",
+      "title": "JBS and National Beef face USDA scrutiny over how cattle are weighed and ranchers are paid - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjY4WURmSnI4MHdnLTlMc2hzdUZkTkZTM3dCZ2JfdG41bXA4d3luUUFUVjNyQ1JIeFllOEpEZzY5anM3dUN3cWJBd09KWWpXTWFsdXdqUl82bkxIZ051NlktSXhwZVgxMkVycnRVM3VXOVhzNU1yc0RCZUtPQmI0TkRPQmQzU0k?oc=5",
+      "source": "The Cool Down",
       "date": "2026-12-14"
     },
     {
@@ -295,22 +305,10 @@
       "date": "2026-12-10"
     },
     {
-      "title": "JBS, National Beef Targeted by USDA in New Meatpacker Probe - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHpNaHhlZ3BPRk5ZUWR2d2g3RG9uWVVyUzgwME1aMGt5dlVmOGVabGNXMWRJQmt0VTM0bUVwMm9oNUhLbW1Vd2Y5M2pTN2tac0ttbC16UzdBV0dqWV9QR08wNVB1YTMtZ09lTUR1SEdrQXYyaFRkcUFrZzM5S19uZWIzdXZ3YWdnWThpTExWck1tenpNdTJaTXNiZV82Q3ctTDlYQVJ3NmRjU0taOXc?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-10"
-    },
-    {
       "title": "JBS, National Beef targeted by USDA in new meatpacker probe - Beef Magazine",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHZRUVNyekFrVjhKVnVfNGZ2OElxTzFpTHJTeGNEQVVOOU1KNmZEWFhMVEhtY1FILUJWSmszTmV6RWtvMTJzaUlteklWLXdOSHRpbkhqaDRLTF83YzRGcjJMTmw1Q3lhVm1laDhfZ05zdVY2Qko5UmhKV3R6M1V2RFdPSTlIZFlRMDVuWHJOMDVsWVdLekFEU0lUZ0ZCdGli?oc=5",
       "source": "Beef Magazine",
       "date": "2026-12-09"
-    },
-    {
-      "title": "Maryland horse rescue targeted twice: Fake invoices cost it $22,000. Then came a copycat Venmo account. - WMAR 2 News Baltimore",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTExSRGhGSzdNQ3J3UkRERk5XOHhVWERnTjdlcFJ6dTRXVjZpWFRna1NHOUNsZHViTERaYUo4UmxXanBRaFRyQnFBZ0FqdlY2Z3c2T1Vtd0lRVk5MUS0zNVpUSzJFNVNNQ2t1eFFjc0tMOEZIOEsyRGZNQ0xfanhrbWpadVFHbGxWU3JkUzJFNnh5NjBGbWVyQVRFVkk1RTNVcGE5NVZRdkFxVzdabHdPYUZ5NHFUT0l5UUpUeE1FbFI3M3JWU0RWejNRWVRFNkk5eEl0UFJlbmdndw?oc=5",
-      "source": "WMAR 2 News Baltimore",
-      "date": "2026-11-24"
     },
     {
       "title": "Give gift of recognition: Nominate a Mid-Atlantic Master Farmer - Farm Progress",
@@ -329,6 +327,12 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYldmR2pZb0luLXFCRXp6Q3ZhNkgwZTVTbl9ieDYza25OMEx1Sk1ITFpZeWc0aHNOM3ZwT2dTRlVFN0ZRY1dSWGw5T05hRUNkU092TS1odTNyT1lkX3hLZU4tbXpIR2VFdVdvNDg2dHdIUzhWU0xaRkJrbHJpR3NBZVBGQ2I3X1psdEhmOTNSeTQ4X1RPcDJ1NkhpRlh3NFpWRXc?oc=5",
       "source": "Morning Ag Clips",
       "date": "2026-11-07"
+    },
+    {
+      "title": "Following President Trump's Executive Orders, USDA Updates its Cash Cattle Market Reports to Advance Transparency - USDA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRjQwN052d0RDczl6QW5obEYyZm1mampRZ280NGJHMW1QR09zUGtuQ01McGpsODhxbGktX0tpSDZ6bno1b1RJYUtmX19Md01OLWdkLTBBbkQ5M2VSd2lJRWh3UjMzOU1UQXpvYTI1c2dyNmVPN3lWZzlWbHBLTmdscXZNT2Q5U2RjUFFFMWl2VVYwMEoxdE9jR2ktZ2p0b18tajRRaDQ5UHZyMEF4Vjh0WGRSWHJIamdXdUlaZWYxQ0lTUF9ISHdEaERWUFhLQkg1RXZSakVCaUZvYUwtMUdrQTV4MWQ0Q1NESVdwNmJ6WQ?oc=5",
+      "source": "USDA (.gov)",
+      "date": "2026-10-20"
     }
   ]
 }
