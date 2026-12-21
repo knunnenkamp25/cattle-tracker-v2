@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:15:00.323Z",
+  "updated": "2026-12-21T20:21:24.674Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -100,9 +100,116 @@
     {
       "date": "2026-12-15",
       "price": 377
+    },
+    {
+      "date": "2026-12-21",
+      "price": 362.5
     }
   ],
   "auctions": [
+    {
+      "code": "RH_LS151",
+      "name": "Staunton VA Livestock Auction",
+      "location": "Richmond, VA",
+      "report_date": "2026-12-21",
+      "head": 285,
+      "categories": [
+        {
+          "label": "Steers 400-500 lb",
+          "low": "450",
+          "high": "468"
+        },
+        {
+          "label": "Steers 500-600 lb",
+          "low": "355",
+          "high": "425"
+        },
+        {
+          "label": "Steers 600-700 lb",
+          "low": "315",
+          "high": "328"
+        },
+        {
+          "label": "Heifers 400-500 lb",
+          "low": "355",
+          "high": "355"
+        },
+        {
+          "label": "Heifers 500-600 lb",
+          "low": "297",
+          "high": "310"
+        },
+        {
+          "label": "Bulls 400-500 lb",
+          "low": "455",
+          "high": "498"
+        },
+        {
+          "label": "Bulls 500-600 lb",
+          "low": "340",
+          "high": "355"
+        },
+        {
+          "label": "Bulls 600-700 lb",
+          "low": "300",
+          "high": "323"
+        }
+      ]
+    },
+    {
+      "code": "RH_LS152",
+      "name": "Tri-State VA Livestock Auction",
+      "location": "Richmond, VA",
+      "report_date": "2026-12-21",
+      "head": 609,
+      "categories": [
+        {
+          "label": "Steers 400-500 lb",
+          "low": "390",
+          "high": "390"
+        },
+        {
+          "label": "Steers 500-600 lb",
+          "low": "300",
+          "high": "355"
+        },
+        {
+          "label": "Steers 600-700 lb",
+          "low": "270",
+          "high": "315"
+        },
+        {
+          "label": "Heifers 400-500 lb",
+          "low": "345",
+          "high": "355"
+        },
+        {
+          "label": "Heifers 500-600 lb",
+          "low": "320",
+          "high": "330"
+        },
+        {
+          "label": "Heifers 600-700 lb",
+          "low": "230",
+          "high": "310"
+        },
+        {
+          "label": "Bulls 400-500 lb",
+          "low": "330",
+          "high": "390"
+        },
+        {
+          "label": "Bulls 500-600 lb",
+          "low": "300",
+          "high": "358"
+        },
+        {
+          "label": "Bulls 600-700 lb",
+          "low": "200",
+          "high": "305"
+        }
+      ]
+    },
     {
       "code": "RH_LS149",
       "name": "Wytheville VA Livestock Auction",
@@ -156,112 +263,21 @@
           "high": "270"
         }
       ]
-    },
-    {
-      "code": "RH_LS151",
-      "name": "Staunton VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-12-15",
-      "head": 547,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "410",
-          "high": "465"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "367",
-          "high": "425"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "330",
-          "high": "385"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "360",
-          "high": "360"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "330",
-          "high": "340"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "350",
-          "high": "405"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "335",
-          "high": "335"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "287",
-          "high": "331"
-        }
-      ]
-    },
-    {
-      "code": "RH_LS152",
-      "name": "Tri-State VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-12-14",
-      "head": 936,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "430",
-          "high": "470"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "330",
-          "high": "400"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "320",
-          "high": "337"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "330",
-          "high": "365"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "275",
-          "high": "330"
-        },
-        {
-          "label": "Heifers 600-700 lb",
-          "low": "270",
-          "high": "315"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "365",
-          "high": "410"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "365",
-          "high": "400"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "305",
-          "high": "305"
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "New USDA tool helps manage heifer retention risk - Farm Progress",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXhqZXlWR1VMUW9SS2hlazd3bWRDdWxBbW12Y1VMeFFBZm5fNzI1YW9IZC1BYTRYRWdWNDlFdmtDQ3VjNXFMT1V6Y1RvZEdZaW5QWmh4NnlmSWZ2RnA3YlRIMlUySE5NOXR5SzYzUVdfY3BiemtaVkFpdkhDd25faDJ5RHVERkJMRTFJ?oc=5",
+      "source": "Farm Progress",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "USDA Boxed Beef Report for December 21, 2026: Sales and Prices - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1pLaGJOM2lqUzREU3RDaVpGNTlSU1Iwb0tzWVRhbjEtejJDV0YxdFZJeTVmVVB2RVdMTU9zc1ltMUQxOHZ2d2F2OEhYUUI5elkwR29qYm1yYnVycWVCMGZvejVIdUhTQ1QxQk5obWU5Z0ZWUVlTZEp6UDFBNWdTQmFjUi15SXVQbVZSY0xRQ2xxZw?oc=5",
+      "source": "IndexBox",
+      "date": "2026-12-21"
+    },
     {
       "title": "Livestock Analysis | Cattle futures bounce ahead of USDA report - Pro Farmer",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUVxSGs2Z2IxUThCV2RibnNTbmVEUm8xYjRoSkdSdTdLNnFfY09obVdzOUFTb0Jfd0RTVUVJQ2k1MGRRUUFHa2RuVkRxT0hwT1hpd1ctdjQyWFljNVFHdDlicmhIQ081MC1OLVRILWhUczFPZDFZNUxVS3pTY0pfWUo3M1VOMEJ3OUJ3YzBxUXBESGZsb0NGZk1IODNPME5JVUo4OXJhQldNU1Yya1hiYjViVV9pUUczbFE?oc=5",
@@ -275,40 +291,22 @@
       "date": "2026-12-18"
     },
     {
-      "title": "USDA Cattle Slaughter and Beef Market Report: December 18 - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZPUGZqMUtuUW5MZWY4QjdteWlkV3JKaFdiOHFrWWZOS2xtWnV4d2JHcTJrbS1mTTV3UDRENndqRk5Fd1R5amRyU1RubG5LNlFQTjA3UENGMkZsNU1BZWtKN18xYkhFaWMzaV9wNkVyVlBWeGxqN2p1MTdVaEJEaFdpMExMRm9QOHpxY1pVMXZuWXZ0cUtBaw?oc=5",
-      "source": "IndexBox",
-      "date": "2026-12-18"
-    },
-    {
       "title": "Cattle prices fall as holiday slaughter cuts reshape the year-end livestock market - AgroLatam",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0xkMG9iZG04YlRWSmxOc3YyMi1MaUtUS0l2emlrbS1XSEZLMk1pS3B5SFVHclo1cnhyNC0zd3NEb2c2aXVjOGl1Xzh5MEMxRlFXT05sb2FuSGpES3ZhVHAtOHBkVUxZcEZuOEVGNlBjOG1Yal9TSlNwanZGeDZVdjdBVEdwUzdCNEExdnZNOFA5ZDdJUk5uUVh2VS1zNHhwb0s4ZFJQOXc1MTh6dW5uRi0xQTllWnZZXzliYnNKTXo?oc=5",
       "source": "AgroLatam",
       "date": "2026-12-17"
     },
     {
-      "title": "What Is Going On With Cattle Prices? - Successful Farming",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rZktoeERGRTB0a05GMEJVU2xZSjFPS2NUSnFHSG54cGwzWnl4WjlVSjJWbmI0azZuNjJRRVdiQktaSjZKU2l5elQzRzZSSmxiYWotS2piMlg1dGhTTm9DQzRncnFPOHNnRHk0WC1uX3VQYnFJREFmNl9EYjE?oc=5",
-      "source": "Successful Farming",
-      "date": "2026-12-14"
+      "title": "USDA report shows tight cattle supplies heading into 2027 - KBHB Radio",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ29HUDlJNVA4YUZ1NDR3NXgzNGp1YjZBWEhhdnJJTjRUT0ktYXBSSkEtVzhlcjk2OGZ5Y3dDMjB0cXAxbHo3aGlxZW1LOUM0VkZVLW1NME00Wm0yMk9HMlZDaldScU9ZbFI1QUttaDhNNnRDaFhWbkl5enFGbFkxWmU5M2l3alU?oc=5",
+      "source": "KBHB Radio",
+      "date": "2026-12-17"
     },
     {
       "title": "Weekly Protein Report: USDA investigation raises questions about competition in cattle markets - The Cattle Site",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDUtS0c2aFZFcWRMaUljcFM1VlluVFRTY2c2cXhxZ0NOTFlZb2FGbFpfWl9zZjZJN09SZEVWcmY0bVJ5WGlLRkFfVy1YVjd0OFB6d1ZsZnFzQTRxdWFNR2xIZl9rdW5VMjM2MEZvd1R3Z3BrNmd2LVNBdXU1MGVEbUJiNFpSR1NwYVdsTlRzcWJzS0R1R0tSYXNPSTRwZHZRMWQ0aTViNDJWTkQxUUFUSWNrZGdiWlBtQ1NDamtqcDg3UkkxdWN2eUhhZko?oc=5",
       "source": "The Cattle Site",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "JBS, National Beef targeted by USDA in new meatpacker probe - Beef Magazine",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHZRUVNyekFrVjhKVnVfNGZ2OElxTzFpTHJTeGNEQVVOOU1KNmZEWFhMVEhtY1FILUJWSmszTmV6RWtvMTJzaUlteklWLXdOSHRpbkhqaDRLTF83YzRGcjJMTmw1Q3lhVm1laDhfZ05zdVY2Qko5UmhKV3R6M1V2RFdPSTlIZFlRMDVuWHJOMDVsWVdLekFEU0lUZ0ZCdGli?oc=5",
-      "source": "Beef Magazine",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Give gift of recognition: Nominate a Mid-Atlantic Master Farmer - Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQng3TGFCeTVRQVVaeGoybzJuRWJBVWFVWXh2UW9uYjhIS1JXNjBPMTZLdEdLNHhKc2FoVWozOXAxYnJ3dW0zSFlsSGM5RHU3VWw1cnRZRVgtTHR0V1d2NFE5dC1PbE5vWkRhZ3pXMXJ6RHJuUTVjVE94QnZOSjFOUUdyZmtldXd0cjA5a2FKMk5kaTNZMEN0dXd1T2ZPYnc?oc=5",
-      "source": "Farm Progress",
-      "date": "2026-11-13"
+      "date": "2026-12-11"
     },
     {
       "title": "Op-Ed: Cattle Market Turmoil Threatens America’s Independent Producers - Morning Ag Clips",
@@ -333,6 +331,12 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzNOelZNTkFjRUNKWl9GazdlTXI4YjNmZUlnLXU1dnZRZC10QTJLRkk0UlhfTEpkWmU0RF83a3YxaEJMU2p4OGVvQ3k3N1Rtc1lpRmFrMzliMndzaGVtUEk2cVJ1dElwTHFScVZyMFc5aVhrMFhPTElFWGpsOXloSl9Vb3lPbE90clZNLVF5MEZDZS12bWYyY0E4bFZHeGZxTnBfaDFEMzU3UQ?oc=5",
       "source": "Pro Farmer",
       "date": "2026-09-18"
+    },
+    {
+      "title": "Virginia Market News Service weekly ag brief — Sept. 4, 2026 - The Tidewater News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTB5X1hueXVLaDFWNUF6QVV4R0k5Qm9DYnMwX0kzaVZjVlJSNVU4cnczZ1dscUdiNmRWQWFfNUFFcFJQb3BwSUZWdjNfeEJweC1vRFgyb25adXc3WktKeVVTRnBaV2RsZkxkSmdvYkJFTUFDaHNweXhfSklDM043SHZUak4yZnlOQ3N5WjNWdHNNbERySFljSVJReW5FYzAtNTZwamtkRTdJWi1EYWlFeQ?oc=5",
+      "source": "The Tidewater News",
+      "date": "2026-09-04"
     }
   ]
 }
