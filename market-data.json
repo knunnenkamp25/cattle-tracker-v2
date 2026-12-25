@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:50:44.122Z",
+  "updated": "2026-12-25T17:51:55.075Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -295,15 +295,15 @@
       "date": "2026-12-21"
     },
     {
+      "title": "Dr. Derrell Peel Discusses USDA’s New Five-State Cattle Price Reporting System - Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQV8xZ3NSY0hDcVVfUXRzb0J3cHdqU081MUdNZElLSV9URHV2bTlaZ2x0MWZ2RlVyQzNkQllDaUFmal9PazdnUlNMMi05NjFvU3FHakczc1BqdG9LTmZ3?oc=5",
+      "source": "Oklahoma Farm Report",
+      "date": "2026-12-17"
+    },
+    {
       "title": "Cattle Prices Extend Losses as Feedlot Margins Shrink Ahead of USDA Report - AgroLatam",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2ZXODFjWWNSbmVRVGt0S2FXamZQZjdSWS1wNFY3VHZDbEZQaWFnM3BJbDhHNWNVbjY5YjhtMkZzaktyQWtGYjVHcE1adUIwVkZ4VjNza3JfRE9ON3NpQjB3b0V2QUhONFpiQ3VVT0FFZk5uWHo1ZTd1SVU3QzNoUWtxTjdlQll0QlN2ZmhvU3hESkpEcHZPVGg1NTBUbGlDVVl4TERJSEMxQXFuNE4zZ0ppd05wUQ?oc=5",
       "source": "AgroLatam",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "What Is Going On With Cattle Prices? - Successful Farming",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rZktoeERGRTB0a05GMEJVU2xZSjFPS2NUSnFHSG54cGwzWnl4WjlVSjJWbmI0azZuNjJRRVdiQktaSjZKU2l5elQzRzZSSmxiYWotS2piMlg1dGhTTm9DQzRncnFPOHNnRHk0WC1uX3VQYnFJREFmNl9EYjE?oc=5",
-      "source": "Successful Farming",
       "date": "2026-12-14"
     },
     {
@@ -311,6 +311,12 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDUtS0c2aFZFcWRMaUljcFM1VlluVFRTY2c2cXhxZ0NOTFlZb2FGbFpfWl9zZjZJN09SZEVWcmY0bVJ5WGlLRkFfVy1YVjd0OFB6d1ZsZnFzQTRxdWFNR2xIZl9rdW5VMjM2MEZvd1R3Z3BrNmd2LVNBdXU1MGVEbUJiNFpSR1NwYVdsTlRzcWJzS0R1R0tSYXNPSTRwZHZRMWQ0aTViNDJWTkQxUUFUSWNrZGdiWlBtQ1NDamtqcDg3UkkxdWN2eUhhZko?oc=5",
       "source": "The Cattle Site",
       "date": "2026-12-11"
+    },
+    {
+      "title": "Op-Ed: Cattle Market Turmoil Threatens America’s Independent Producers - Morning Ag Clips",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYldmR2pZb0luLXFCRXp6Q3ZhNkgwZTVTbl9ieDYza25OMEx1Sk1ITFpZeWc0aHNOM3ZwT2dTRlVFN0ZRY1dSWGw5T05hRUNkU092TS1odTNyT1lkX3hLZU4tbXpIR2VFdVdvNDg2dHdIUzhWU0xaRkJrbHJpR3NBZVBGQ2I3X1psdEhmOTNSeTQ4X1RPcDJ1NkhpRlh3NFpWRXc?oc=5",
+      "source": "Morning Ag Clips",
+      "date": "2026-11-06"
     },
     {
       "title": "Following President Trump's Executive Orders, USDA Updates its Cash Cattle Market Reports to Advance Transparency - USDA (.gov)",
@@ -335,12 +341,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTB5X1hueXVLaDFWNUF6QVV4R0k5Qm9DYnMwX0kzaVZjVlJSNVU4cnczZ1dscUdiNmRWQWFfNUFFcFJQb3BwSUZWdjNfeEJweC1vRFgyb25adXc3WktKeVVTRnBaV2RsZkxkSmdvYkJFTUFDaHNweXhfSklDM043SHZUak4yZnlOQ3N5WjNWdHNNbERySFljSVJReW5FYzAtNTZwamtkRTdJWi1EYWlFeQ?oc=5",
       "source": "The Tidewater News",
       "date": "2026-09-04"
-    },
-    {
-      "title": "Governor Spanberger Stands Alongside Cattlemen Facing Rising Input Costs, Consequences of Trump Administration Plan to Undercut Virginia Beef - Governor of Virginia (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmdDUmtMTnFzdnpkS1J4Z1kxdUFPd01OMTN2NnM4NjFDa2lmcFZ1NmNVUzY0TzVncWIzUGxHREF5blB4ZV9FMUVqcGtBNXlzTHdwc3VsOTdJUEhtZ3ExRFQ4N01mMHRFZVYtdXZIcWdKazJiZzRacFpVbTZBV3JtUmZmS3ZaU0Q5bjdBV3NqVzBnblN2N2RSb2sxSGt2YmM?oc=5",
-      "source": "Governor of Virginia (.gov)",
-      "date": "2026-09-01"
     }
   ]
 }
