@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:54:32.463Z",
+  "updated": "2026-12-27T17:26:59.731Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -271,12 +271,6 @@
   ],
   "news": [
     {
-      "title": "USDA Five-Area Cattle Market Recap: Dec. 23, 2026 - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3VwNkZCck9sc3Z6eXpRSDlraXpBZGZSNXN0d3p5UU9LQVR4UGg1dXdCT29TYnFmWGVCa1ZyeDlMX1plQk0xdmQ5MExpVVJ2aTlWWlpqR0dMSFUtTGszNERKa19hSFgwYThfRk1oS1lPWjBuU1lPcXRkLXEzdkpGb3JXNmtYc0ZOWmZqRDdzMnFVX3c?oc=5",
-      "source": "IndexBox",
-      "date": "2026-12-24"
-    },
-    {
       "title": "USDA Lowers Cattle Price Expectations for 2027 - RFD-TV",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnb0ZWQnlobGZrN2FDMWhza2VNaEZscjBjenRyTnlyNWFDSzgyNGkzZ3lxVEc2RFQ3bFlwX3dfVnpxNGh0N3J5eXRKTXFrODNMdWc1U2E3X1RuRTloS0ZTSzBQU0FIRDcxdGFKLVIwZjNHbEhYX1Zr?oc=5",
       "source": "RFD-TV",
@@ -289,28 +283,34 @@
       "date": "2026-12-22"
     },
     {
-      "title": "USDA report shows tight cattle supplies heading into 2027 - The Rapid City Post",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQRm9NX0JkMU9KalN0cXNfcW55MjRQbUR1aXZ2ZVlFUzNYRnpvXzVVNm9SbHdqanBlRm1fN0REcW1ScnBoNFJqMU5xdU5SSHJUYXo0bW5WX0xxYkg2WjFJNU9WZThvMHNMMFE?oc=5",
-      "source": "The Rapid City Post",
-      "date": "2026-12-21"
-    },
-    {
       "title": "New USDA tool helps manage heifer retention risk - Farm Progress",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXhqZXlWR1VMUW9SS2hlazd3bWRDdWxBbW12Y1VMeFFBZm5fNzI1YW9IZC1BYTRYRWdWNDlFdmtDQ3VjNXFMT1V6Y1RvZEdZaW5QWmh4NnlmSWZ2RnA3YlRIMlUySE5NOXR5SzYzUVdfY3BiemtaVkFpdkhDd25faDJ5RHVERkJMRTFJ?oc=5",
       "source": "Farm Progress",
       "date": "2026-12-21"
     },
     {
-      "title": "Cattle Prices Extend Losses as Feedlot Margins Shrink Ahead of USDA Report - AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2ZXODFjWWNSbmVRVGt0S2FXamZQZjdSWS1wNFY3VHZDbEZQaWFnM3BJbDhHNWNVbjY5YjhtMkZzaktyQWtGYjVHcE1adUIwVkZ4VjNza3JfRE9ON3NpQjB3b0V2QUhONFpiQ3VVT0FFZk5uWHo1ZTd1SVU3QzNoUWtxTjdlQll0QlN2ZmhvU3hESkpEcHZPVGg1NTBUbGlDVVl4TERJSEMxQXFuNE4zZ0ppd05wUQ?oc=5",
-      "source": "AgroLatam",
-      "date": "2026-12-14"
+      "title": "Dr. Derrell Peel Discusses USDA’s New Five-State Cattle Price Reporting System - Oklahoma Farm Report",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQV8xZ3NSY0hDcVVfUXRzb0J3cHdqU081MUdNZElLSV9URHV2bTlaZ2x0MWZ2RlVyQzNkQllDaUFmal9PazdnUlNMMi05NjFvU3FHakczc1BqdG9LTmZ3?oc=5",
+      "source": "Oklahoma Farm Report",
+      "date": "2026-12-17"
     },
     {
       "title": "Weekly Protein Report: USDA investigation raises questions about competition in cattle markets - The Cattle Site",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDUtS0c2aFZFcWRMaUljcFM1VlluVFRTY2c2cXhxZ0NOTFlZb2FGbFpfWl9zZjZJN09SZEVWcmY0bVJ5WGlLRkFfVy1YVjd0OFB6d1ZsZnFzQTRxdWFNR2xIZl9rdW5VMjM2MEZvd1R3Z3BrNmd2LVNBdXU1MGVEbUJiNFpSR1NwYVdsTlRzcWJzS0R1R0tSYXNPSTRwZHZRMWQ0aTViNDJWTkQxUUFUSWNrZGdiWlBtQ1NDamtqcDg3UkkxdWN2eUhhZko?oc=5",
       "source": "The Cattle Site",
       "date": "2026-12-11"
+    },
+    {
+      "title": "USDA Targets JBS and National Beef in Antitrust Investigation - AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaDZsZG5Sd1E4WDg4a0hSdHZ2clN4Q3d2LVRMVjFOZUV2MVBDSmJoSXBkam1fdlVFQS1INXNQRUc5aEhiOWYyMjBoS1UtVWo0WHRlYlZLV0JhanZKcVRDZWl1enNLTG81VGYxZXVuMzVkTnNXQTg4U0xvQUpoeGRKVVJCVHZIajFsSW5HTmVsNU13NWNuMXJiaHdVTlAwdGlSVnd2UQ?oc=5",
+      "source": "AgroLatam",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "JBS, National Beef targeted by USDA in new meatpacker probe - Beef Magazine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHZRUVNyekFrVjhKVnVfNGZ2OElxTzFpTHJTeGNEQVVOOU1KNmZEWFhMVEhtY1FILUJWSmszTmV6RWtvMTJzaUlteklWLXdOSHRpbkhqaDRLTF83YzRGcjJMTmw1Q3lhVm1laDhfZ05zdVY2Qko5UmhKV3R6M1V2RFdPSTlIZFlRMDVuWHJOMDVsWVdLekFEU0lUZ0ZCdGli?oc=5",
+      "source": "Beef Magazine",
+      "date": "2026-12-09"
     },
     {
       "title": "Op-Ed: Cattle Market Turmoil Threatens America’s Independent Producers - Morning Ag Clips",
