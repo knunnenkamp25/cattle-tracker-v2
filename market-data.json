@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:26:59.731Z",
+  "updated": "2026-12-28T21:36:38.447Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -269,78 +269,5 @@
       ]
     }
   ],
-  "news": [
-    {
-      "title": "USDA Lowers Cattle Price Expectations for 2027 - RFD-TV",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnb0ZWQnlobGZrN2FDMWhza2VNaEZscjBjenRyTnlyNWFDSzgyNGkzZ3lxVEc2RFQ3bFlwX3dfVnpxNGh0N3J5eXRKTXFrODNMdWc1U2E3X1RuRTloS0ZTSzBQU0FIRDcxdGFKLVIwZjNHbEhYX1Zr?oc=5",
-      "source": "RFD-TV",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Feeder cattle auction results - High Plains Journal",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWY2tDUVlva3U3Wkk2R0VJSm5Pb1ZraUF6VElMczl4WHdVYXcwV2hxNEpVX25oUXpQd1BvUkhLa3kxdGd3VlJJT1VEUzlOU2JPOHpOXzVISWJHbTUyRFlqcjFSZmNtcno0c3Fv?oc=5",
-      "source": "High Plains Journal",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "New USDA tool helps manage heifer retention risk - Farm Progress",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXhqZXlWR1VMUW9SS2hlazd3bWRDdWxBbW12Y1VMeFFBZm5fNzI1YW9IZC1BYTRYRWdWNDlFdmtDQ3VjNXFMT1V6Y1RvZEdZaW5QWmh4NnlmSWZ2RnA3YlRIMlUySE5NOXR5SzYzUVdfY3BiemtaVkFpdkhDd25faDJ5RHVERkJMRTFJ?oc=5",
-      "source": "Farm Progress",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Dr. Derrell Peel Discusses USDA’s New Five-State Cattle Price Reporting System - Oklahoma Farm Report",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQV8xZ3NSY0hDcVVfUXRzb0J3cHdqU081MUdNZElLSV9URHV2bTlaZ2x0MWZ2RlVyQzNkQllDaUFmal9PazdnUlNMMi05NjFvU3FHakczc1BqdG9LTmZ3?oc=5",
-      "source": "Oklahoma Farm Report",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Weekly Protein Report: USDA investigation raises questions about competition in cattle markets - The Cattle Site",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDUtS0c2aFZFcWRMaUljcFM1VlluVFRTY2c2cXhxZ0NOTFlZb2FGbFpfWl9zZjZJN09SZEVWcmY0bVJ5WGlLRkFfVy1YVjd0OFB6d1ZsZnFzQTRxdWFNR2xIZl9rdW5VMjM2MEZvd1R3Z3BrNmd2LVNBdXU1MGVEbUJiNFpSR1NwYVdsTlRzcWJzS0R1R0tSYXNPSTRwZHZRMWQ0aTViNDJWTkQxUUFUSWNrZGdiWlBtQ1NDamtqcDg3UkkxdWN2eUhhZko?oc=5",
-      "source": "The Cattle Site",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "USDA Targets JBS and National Beef in Antitrust Investigation - AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaDZsZG5Sd1E4WDg4a0hSdHZ2clN4Q3d2LVRMVjFOZUV2MVBDSmJoSXBkam1fdlVFQS1INXNQRUc5aEhiOWYyMjBoS1UtVWo0WHRlYlZLV0JhanZKcVRDZWl1enNLTG81VGYxZXVuMzVkTnNXQTg4U0xvQUpoeGRKVVJCVHZIajFsSW5HTmVsNU13NWNuMXJiaHdVTlAwdGlSVnd2UQ?oc=5",
-      "source": "AgroLatam",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "JBS, National Beef targeted by USDA in new meatpacker probe - Beef Magazine",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHZRUVNyekFrVjhKVnVfNGZ2OElxTzFpTHJTeGNEQVVOOU1KNmZEWFhMVEhtY1FILUJWSmszTmV6RWtvMTJzaUlteklWLXdOSHRpbkhqaDRLTF83YzRGcjJMTmw1Q3lhVm1laDhfZ05zdVY2Qko5UmhKV3R6M1V2RFdPSTlIZFlRMDVuWHJOMDVsWVdLekFEU0lUZ0ZCdGli?oc=5",
-      "source": "Beef Magazine",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Op-Ed: Cattle Market Turmoil Threatens America’s Independent Producers - Morning Ag Clips",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYldmR2pZb0luLXFCRXp6Q3ZhNkgwZTVTbl9ieDYza25OMEx1Sk1ITFpZeWc0aHNOM3ZwT2dTRlVFN0ZRY1dSWGw5T05hRUNkU092TS1odTNyT1lkX3hLZU4tbXpIR2VFdVdvNDg2dHdIUzhWU0xaRkJrbHJpR3NBZVBGQ2I3X1psdEhmOTNSeTQ4X1RPcDJ1NkhpRlh3NFpWRXc?oc=5",
-      "source": "Morning Ag Clips",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "Following President Trump's Executive Orders, USDA Updates its Cash Cattle Market Reports to Advance Transparency - USDA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRjQwN052d0RDczl6QW5obEYyZm1mampRZ280NGJHMW1QR09zUGtuQ01McGpsODhxbGktX0tpSDZ6bno1b1RJYUtmX19Md01OLWdkLTBBbkQ5M2VSd2lJRWh3UjMzOU1UQXpvYTI1c2dyNmVPN3lWZzlWbHBLTmdscXZNT2Q5U2RjUFFFMWl2VVYwMEoxdE9jR2ktZ2p0b18tajRRaDQ5UHZyMEF4Vjh0WGRSWHJIamdXdUlaZWYxQ0lTUF9ISHdEaERWUFhLQkg1RXZSakVCaUZvYUwtMUdrQTV4MWQ0Q1NESVdwNmJ6WQ?oc=5",
-      "source": "USDA (.gov)",
-      "date": "2026-10-20"
-    },
-    {
-      "title": "First Thing Today | Soybeans lead grains lower on Trump-Xi summit disappointment - Pro Farmer",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXo1UUR3UmstalBNRlBjbU9vYXRvQ3ptZUg1NFhBNjZIQ0JiTEotLTBTUW9xdnFsSGROQlA0bUNmQ1Zlbk1aMW1jRzZ0SE5BVTc4Y3ppSUwwdDAtMG5RRGd1QUJPWURIYUpESnJldkstenhZaUNWUUFIMFdmME10eVFXXzV6dWExTW1DU3BObV8xeE5TZDVfTDRvTlczRUNiQjBCWU1kaXNwb19JSzc3RDlOclduSUVPUmdIWVVVTDhQQQ?oc=5",
-      "source": "Pro Farmer",
-      "date": "2026-09-28"
-    },
-    {
-      "title": "First Thing Today | Grains mixed overnight; bulls need a spark - Pro Farmer",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzNOelZNTkFjRUNKWl9GazdlTXI4YjNmZUlnLXU1dnZRZC10QTJLRkk0UlhfTEpkWmU0RF83a3YxaEJMU2p4OGVvQ3k3N1Rtc1lpRmFrMzliMndzaGVtUEk2cVJ1dElwTHFScVZyMFc5aVhrMFhPTElFWGpsOXloSl9Vb3lPbE90clZNLVF5MEZDZS12bWYyY0E4bFZHeGZxTnBfaDFEMzU3UQ?oc=5",
-      "source": "Pro Farmer",
-      "date": "2026-09-18"
-    },
-    {
-      "title": "Virginia Market News Service weekly ag brief — Sept. 4, 2026 - The Tidewater News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTB5X1hueXVLaDFWNUF6QVV4R0k5Qm9DYnMwX0kzaVZjVlJSNVU4cnczZ1dscUdiNmRWQWFfNUFFcFJQb3BwSUZWdjNfeEJweC1vRFgyb25adXc3WktKeVVTRnBaV2RsZkxkSmdvYkJFTUFDaHNweXhfSklDM043SHZUak4yZnlOQ3N5WjNWdHNNbERySFljSVJReW5FYzAtNTZwamtkRTdJWi1EYWlFeQ?oc=5",
-      "source": "The Tidewater News",
-      "date": "2026-09-04"
-    }
-  ]
+  "news": []
 }
