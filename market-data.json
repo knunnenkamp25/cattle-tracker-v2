@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:35:36.988Z",
+  "updated": "2026-12-31T18:54:03.251Z",
   "series": [
     {
       "date": "2026-10-05",
@@ -103,7 +103,7 @@
     },
     {
       "date": "2026-12-21",
-      "price": 362.5
+      "price": 348.75
     },
     {
       "date": "2026-12-23",
@@ -111,55 +111,6 @@
     }
   ],
   "auctions": [
-    {
-      "code": "RH_LS151",
-      "name": "Staunton VA Livestock Auction",
-      "location": "Richmond, VA",
-      "report_date": "2026-12-23",
-      "head": 285,
-      "categories": [
-        {
-          "label": "Steers 400-500 lb",
-          "low": "450",
-          "high": "468"
-        },
-        {
-          "label": "Steers 500-600 lb",
-          "low": "355",
-          "high": "425"
-        },
-        {
-          "label": "Steers 600-700 lb",
-          "low": "315",
-          "high": "328"
-        },
-        {
-          "label": "Heifers 400-500 lb",
-          "low": "355",
-          "high": "355"
-        },
-        {
-          "label": "Heifers 500-600 lb",
-          "low": "297",
-          "high": "310"
-        },
-        {
-          "label": "Bulls 400-500 lb",
-          "low": "455",
-          "high": "498"
-        },
-        {
-          "label": "Bulls 500-600 lb",
-          "low": "340",
-          "high": "355"
-        },
-        {
-          "label": "Bulls 600-700 lb",
-          "low": "300",
-          "high": "323"
-        }
-      ]
-    },
     {
       "code": "RH_LS152",
       "name": "Tri-State VA Livestock Auction",
@@ -271,21 +222,27 @@
   ],
   "news": [
     {
+      "title": "USDA Expands Price Protection for Retained Beef Heifers - RFD-TV",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1B4c3lDWVVlZkFzRlBEQlhMS2Q5eG5OSnJBUG1aZGRUdUt2b2F6S3c4Vzk1Tk9SYkk5VmVuS1ZVR3pVb0p4SzVTSW5RVFFEMThkelNzVWdLTlRfd3RSZEhfRmdOV1B0cEpEVExzTVF5N0tFSnFNRTRrd1hJNF9UZXZudw?oc=5",
+      "source": "RFD-TV",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Negotiated Cattle Prices Rise in Western Cornbelt and Nebraska - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOE1sMmhNbDA2WGJWcm5KbWE1ZGpfMkFXdEFCRV9YaHVoclRfODZFUkIzMEg3NzVGejhPUVhvbVRGZTc1T3Q4dmpiTFNKXzA2bW5BdFQwRmdtLW16WW5PSnUtXy1zSkNycnhIOXhIQW5ST3B3b0FNTnlreFBWblJMb19tSDFiZWUtc2xWQnhJZmt1S3M?oc=5",
+      "source": "IndexBox",
+      "date": "2026-12-31"
+    },
+    {
       "title": "Weekly cattle market report - High Plains Journal",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtRF93YXh6TTBrdjl6aFdLNV9mM29MQkhOXzF6V0g1dzF4NUNaYWJmdnlZZDVTQ0VlT1BhendDZ1NFa0RmbU1ESk9EZTBENnJDLXNRMm01SE9idmpSLTVOZkFaZVZfZw?oc=5",
       "source": "High Plains Journal",
       "date": "2026-12-30"
     },
     {
-      "title": "Dec. 30 USDA Boxed Beef Prices: Choice, Select and Ground Beef - News and Statistics - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk5Jdjk5Q2ZRVk5fYXRFUnJVSUpoLXVVU2pVTnMxd0FaUEx4ZDlwUG9XRFFKTHNQUXc5bXhwUW5xX1F1M1g0RFhWTk01Vkc0amZ1dUc5Q2pKbGhUREowLVlzUEl3VGo1T2pGVGYzT1F1c1pDTHFXT0pxUC16QVVKUlU5RUQ?oc=5",
-      "source": "IndexBox",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "USDA rolls out new insurance option to encourage beef herd rebuilding - KBEAR 92.3 - Rural Radio Network",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmx6SHhpdFVmWlJZNmdfRnFYZmZCamx5MG1vXzVkU0cyUkFvakpWcllITDN2d2tOWTBLNkxWVGRfYUU3dUFjZTIyRV9mdGl6S0ZRcUNhT1I1WkRVemNYMDQtYkwwZWVpcGtKV0lTb0RRcndqM1JJV0RtX004WWptcXlpaWR2TnY0RENIRGh5V1FDSFNNNmF0cDQ1bDdqS0hSdU9UZ19mVQ?oc=5",
-      "source": "Rural Radio Network",
+      "title": "USDA announces availability of LRP Breeding Cattle - Beef Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUG5DYzUwbEN4SmpvTXAzYzJEMVJFQlY0azZ1ZjFXMGEzSVdiRVdrTlBuMVJNMktBY2I1SDRrTG5wbzJKMkU1WXktbExBdmNoV05fbmdXaE9SbDNtaFI2MFZDQmxNbGpMS2k0NmxyUl9qXzQwdjlhTHg3ZkNXYVk0dHQ0X0ZYbmthV3BWbFlWMHJrTG41eXQ5ekpQbjJlM01PakE?oc=5",
+      "source": "Beef Magazine",
       "date": "2026-12-29"
     },
     {
@@ -295,10 +252,10 @@
       "date": "2026-12-29"
     },
     {
-      "title": "USDA Lowers Cattle Price Expectations for 2027 - RFD-TV",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnb0ZWQnlobGZrN2FDMWhza2VNaEZscjBjenRyTnlyNWFDSzgyNGkzZ3lxVEc2RFQ3bFlwX3dfVnpxNGh0N3J5eXRKTXFrODNMdWc1U2E3X1RuRTloS0ZTSzBQU0FIRDcxdGFKLVIwZjNHbEhYX1Zr?oc=5",
-      "source": "RFD-TV",
-      "date": "2026-12-23"
+      "title": "USDA rolls out new insurance option to encourage beef herd rebuilding - KBEAR 92.3 - Rural Radio Network",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmx6SHhpdFVmWlJZNmdfRnFYZmZCamx5MG1vXzVkU0cyUkFvakpWcllITDN2d2tOWTBLNkxWVGRfYUU3dUFjZTIyRV9mdGl6S0ZRcUNhT1I1WkRVemNYMDQtYkwwZWVpcGtKV0lTb0RRcndqM1JJV0RtX004WWptcXlpaWR2TnY0RENIRGh5V1FDSFNNNmF0cDQ1bDdqS0hSdU9UZ19mVQ?oc=5",
+      "source": "Rural Radio Network",
+      "date": "2026-12-29"
     },
     {
       "title": "Weekly Protein Report: USDA investigation raises questions about competition in cattle markets - The Cattle Site",
@@ -323,12 +280,6 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRjQwN052d0RDczl6QW5obEYyZm1mampRZ280NGJHMW1QR09zUGtuQ01McGpsODhxbGktX0tpSDZ6bno1b1RJYUtmX19Md01OLWdkLTBBbkQ5M2VSd2lJRWh3UjMzOU1UQXpvYTI1c2dyNmVPN3lWZzlWbHBLTmdscXZNT2Q5U2RjUFFFMWl2VVYwMEoxdE9jR2ktZ2p0b18tajRRaDQ5UHZyMEF4Vjh0WGRSWHJIamdXdUlaZWYxQ0lTUF9ISHdEaERWUFhLQkg1RXZSakVCaUZvYUwtMUdrQTV4MWQ0Q1NESVdwNmJ6WQ?oc=5",
       "source": "USDA (.gov)",
       "date": "2026-10-20"
-    },
-    {
-      "title": "Cattle Market Standoff: Shrinking Supply Meets Stalled Wholesale Beef Prices - Drovers Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDIyblJGTC1pMVI1aktudC00VXA3eW5SOS1rRUdtZ2lyamJiNl82eVNBOHBMR0stUjdnaG5Tb0tyNWJab2pMNFlOS2ZhUDM0ZGpNVi15cmVWQ09EeXQtVnVxTjc2ak55TV83V1VmX3dKX1ZQeTBBSTRERDF4VEl5Q1hXWVNpV1Y3NVhCMS1SVVhRQi1wc1dVTklaSklUanNhUU5hNDJhUQ?oc=5",
-      "source": "Drovers Magazine",
-      "date": "2026-10-13"
     },
     {
       "title": "First Thing Today | Soybeans lead grains lower on Trump-Xi summit disappointment - Pro Farmer",
